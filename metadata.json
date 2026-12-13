@@ -1,0 +1,6 @@
+{
+  "name": "FRG PANEL",
+  "description": "Premium floating HUD panel with customizable FOV ring, crosshair overlay, and real-time device diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

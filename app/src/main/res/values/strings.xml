@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">FRG PANEL</string>
+    <string name="brand_cheats_title">FRG CHEATS</string>
+    <string name="brand_subtitle">Premium Gaming Panel</string>
+    <string name="device_details_title">DEVICE DETAILS</string>
+    <string name="floating_permission_title">FLOATING PERMISSION</string>
+    <string name="permission_granted">GRANTED</string>
+    <string name="permission_required">REQUIRED</string>
+    <string name="grant_permission_cta">ALLOW OVERLAY</string>
+    <string name="start_panel_cta">START PANEL</string>
+    <string name="stop_panel_cta">STOP PANEL</string>
+    <string name="panel_running_hint">Floating overlay is active on screen</string>
+    <string name="panel_permission_ready_hint">Tap START PANEL to launch FRG CHEATS floating HUD</string>
+    <string name="panel_ready_hint">Grant overlay permission to launch the floating panel</string>
+    <string name="overlay_notification_channel_name">FRG Panel Overlay</string>
+    <string name="overlay_notification_title">FRG CHEATS Active</string>
+    <string name="overlay_notification_body">Floating HUD panel is running. Tap to open controls.</string>
+    <string name="overlay_notification_stop">Stop</string>
+    <string name="footer_credit">Crafted with ♥ by FRG Cheats</string>
+    <string name="cd_app_emblem">FRG Panel emblem</string>
+    <string name="cd_minimize_panel">Minimize panel</string>
+    <string name="cd_close_panel">Close panel</string>
+    <string name="cd_restore_panel">Open FRG Cheats panel</string>
+    <string name="target_game_title">SELECT GAME</string>
+    <string name="game_not_installed_toast">%1$s is not installed on this device</string>
+</resources>
